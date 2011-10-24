@@ -12,7 +12,7 @@ Pickles is very simple at heart.  You point it to a directory tree containing yo
 
 There are currently three ways of running Pickles:
 
-- [Console Application][ConsoleApplication]
+- [ConsoleApplication][Console Application]
 - [NAnt task][NAntTask]
 - [MSBuild Task][MSBuildTask]
 

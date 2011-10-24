@@ -12,9 +12,9 @@ Pickles is very simple at heart.  You point it to a directory tree containing yo
 
 There are currently three ways of running Pickles:
 
-- [Console Application](Console-Application)
-- [NAnt task](NAntTask)
-- [MSBuild Task](MSBuildTask)
+- [Console Application][ConsoleApplication]
+- [NAnt task][NAntTask]
+- [MSBuild Task][MSBuildTask]
 
 Where did it come from?
 -----------------------
@@ -30,7 +30,7 @@ I build Pickles to overcome this last limitation and help make SpecFlow be part 
 Contributions
 -------------
 
-See the [Contributions](Contributions) page
+See the [Contributions][HowToContribute] page
 
 Acknowledgements
 ----------------

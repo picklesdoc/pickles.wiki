@@ -1,4 +1,4 @@
-Welcome!
+Welcome to Pickles!
 ============================
 
 Have you had your features locked up in your code too long?  Been struggling for a way to share them with your client and use them as a reference?  Interested in starting living documentation?  If so, then Pickles is for you. What better way to preserve cucumbers than to pickle them ... (insert hook stage-left here)

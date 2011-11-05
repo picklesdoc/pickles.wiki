@@ -12,6 +12,8 @@ Pickles is very simple at heart.  You point it to a directory tree containing yo
 
 ### That's all cool, but how do I run it?
 
+See the [[Getting Started|GettingStarted]] page for more details.
+
 There are currently three ways of running Pickles:
 
 - [[Console Application|ConsoleApplication]]
@@ -25,7 +27,7 @@ The console application should be easy to add into any build process and the NAn
 There are a lot of options available to you here for using the generated output. Here are some ideas:
 
 1. Deploy the static HTML to any web server and allow users to access it from there, no special plugins, mods, assemblies, etc. required
-1.1. A variant on this idea might be to create a small HTML introduction page that links to different versions of the documentation
+-- A variant on this idea might be to create a small HTML introduction page that links to different versions of the documentation
 2. Zip up the static HTML into an archive and deploy it alongside your executable
 
 Where did it come from?

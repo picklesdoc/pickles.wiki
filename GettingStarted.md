@@ -7,3 +7,5 @@ It's very easy to get started with Pickles.
 - Run the 'build-release'.cmd file to build and package the tools.
 - Pick the runner you want (Console, NAnt or MSBuild)
 -- See the Pickles.Example project for ideas on how to integrate Pickles into your own project.
+
+We will be adding pre-built download packages very soon!

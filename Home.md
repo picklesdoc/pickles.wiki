@@ -19,6 +19,7 @@ There are currently three ways of running Pickles:
 - [[Console Application|ConsoleApplication]]
 - [[NAnt task|NAntTask]]
 - [[MSBuild Task|MSBuildTask]]
+- [[PowerShell commandlet|PowerShell commandlet]]
 
 The console application should be easy to add into any build process and the NAnt and MSBuild runners are meant to work with the most popular build tools in the .NET space right now.
 

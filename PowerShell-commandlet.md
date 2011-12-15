@@ -25,4 +25,4 @@ Listed below are the parameters that you can use with Pickle-Features (in versio
 `Pickle-Features -FeatureDirectory .\Features -OutputDirectory .\Html`
 
 ### Example - full usage
-`Pickle-Features -FeatureDirectory .\Features -OutputDirectory .\Html -`
+`Pickle-Features -FeatureDirectory .\Features -OutputDirectory .\Html -SystemUnderTestName ThePickler -SystemUnderTestVersion 1.0.4.1234 -Language sv -TestResultsFile .\TestResults\TestResult20111215.xml`

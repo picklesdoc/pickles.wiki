@@ -4,15 +4,15 @@
 
 If the user decides to weave test results into the generated output then this specifies what format the test results are in.  This is usually dependent on the test runner that was used to produce the results
 
-**Note**: The value passed to this argument is case-insensitive.  i.e. NUnit = nunit = NUNIT
+**Note**: The value passed to this argument is case-insensitive.  i.e. HTML = html= HtMl
 
 ### Default Value
 
-NUnit
+html
 
 ### Possible Values
 
-NUnit, xUnit
+html, json, word, dita
 
 ### Usage
 

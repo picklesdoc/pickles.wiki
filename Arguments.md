@@ -1,6 +1,6 @@
 # Arguments
 
-This page lists the various arguments available to the user when using Pickles.  A detailed explanation of the parameter, list of possible values and an example of how it is used with each one of the test runners is provided.
+Pickles provides several arguments for you to customize how it operates.  Each arguments exact usage will depend on the runner that is being used (i.e. console, powershell, etc.).  The links below provide descriptions of each parameter and how it is used in the different runners along with information on defaults and ranges of possible values.
 
 * [[Feature Directory|ArgumentsFeatureDirectory]]
 * [[Output Directory|ArgumentsOutputDirectory]]

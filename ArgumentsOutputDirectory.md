@@ -1,4 +1,4 @@
-## Output Directory
+# Output Directory
 
 ### Explanation
 

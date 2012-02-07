@@ -9,7 +9,7 @@ Allows the user to select what format the generated output will be written in.  
 - Word (OpenXML)
 - JSON
 
-For more information on the DITA output format, visit http://www.dita-ot.org
+For more information on the DITA output format, visit http://dita-ot.sourceforge.net/
 
 **Note**: The value passed to this argument is case-insensitive.  i.e. HTML = html= HtMl
 

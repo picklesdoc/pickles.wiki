@@ -1,4 +1,4 @@
-# Link Results File
+# Test Results File
 
 ### Explanation
 

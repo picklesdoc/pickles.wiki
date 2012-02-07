@@ -17,6 +17,7 @@ Any valid directory path, either absolute or relative.
 * Console
 
 `Pickles.exe --feature-directory=C:\MyProject\Features`
+
 `Pickles.exe -f=C:\MyProject\Features`
 
 * Powershell

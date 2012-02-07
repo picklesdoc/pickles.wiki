@@ -5,4 +5,6 @@ This page lists the various arguments available to the user when using Pickles. 
 * [[Feature Directory|ArgumentsFeatureDirectory]]
 * [[Output Directory|ArgumentsOutputDirectory]]
 * [[Documentation Format|ArgumentsDocumentationFormat]]
+* [[System Under Test Name|ArgumentsSystemUnderTestName]]
+* [[System Under Test Version|ArgumentsSystemUnderTestVersion]]
 

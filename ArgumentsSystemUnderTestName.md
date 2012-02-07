@@ -2,7 +2,7 @@
 
 ### Explanation
 
-This is the name of the system under test.  Since Pickles is designed to be used with any platform/language that supports Gherkin feature files we cannot rely on reading in an assembly or a jar file to retrieve metadata about the system under test.  Instead, The user can use this attribute to name the system under test.
+This is the name of the system under test.  Since Pickles is designed to be used with any platform/language that supports Gherkin feature files we cannot rely on reading in an assembly or a jar file to retrieve metadata about the system under test.  Instead, The user can use this argument to name the system under test.
 
 ### Default Value
 

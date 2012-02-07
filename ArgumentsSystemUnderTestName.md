@@ -1,4 +1,4 @@
-## System Under Test Name
+# System Under Test Name
 
 ### Explanation
 

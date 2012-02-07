@@ -4,5 +4,5 @@ This page lists the various arguments available to the user when using Pickles. 
 
 * [[Feature Directory|ArgumentsFeatureDirectory]]
 * [[Output Directory|ArgumentsOutputDirectory]]
-* [[DocumentationFormat|ArgumentsDocumentationFormat]]
+* [[Documentation Format|ArgumentsDocumentationFormat]]
 

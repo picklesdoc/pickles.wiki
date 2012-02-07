@@ -2,7 +2,14 @@
 
 ### Explanation
 
-If the user decides to weave test results into the generated output then this specifies what format the test results are in.  This is usually dependent on the test runner that was used to produce the results
+Allows the user to select what format the generated output will be written in.  Currently, the available options are:
+
+- HTML
+- DITA
+- Word (OpenXML)
+- JSON
+
+For more information on the DITA output format, visit http://www.dita-ot.org
 
 **Note**: The value passed to this argument is case-insensitive.  i.e. HTML = html= HtMl
 

@@ -7,4 +7,6 @@ Pickles provides several arguments for you to customize how it operates.  Each a
 * [[Documentation Format|ArgumentsDocumentationFormat]]
 * [[System Under Test Name|ArgumentsSystemUnderTestName]]
 * [[System Under Test Version|ArgumentsSystemUnderTestVersion]]
+* [[Test Results Format|ArgumentsTestResultsFormat]]
+* [[Test Results File|ArgumentsTestResultsFile]]
 

@@ -21,6 +21,7 @@ Any valid directory path, either absolute or relative.
 * Console
 
 `Pickles.exe --feature-directory=C:\MyProject\Features`
+`Pickles.exe -f=C:\MyProject\Features`
 
 * Powershell
 
@@ -29,11 +30,14 @@ Any valid directory path, either absolute or relative.
 * MSBuild
 
     <Target Name="document">
-        <MakeDir Directories="$(OutputDirectory)" />
-        <Pickles FeatureDirectory="$(FeatureDirectory)" OutputDirectory="$(OutputDirectory)" />
+        <Pickles FeatureDirectory="$(FeatureDirectory)" />
     </Target>
 
 * NAnt
+
+    <Target Name="document">
+        <Pickles FeatureDirectory="$(FeatureDirectory)" />
+    </Target>
 
 ## Output Directory
 
@@ -52,9 +56,25 @@ Any valid directory path, either absolute or relative.
 ### Usage
 
 * Console
+
+`Pickles.exe --output-directory=C:\GeneratedDocs`
+`Pickles.exe -o=C:\GeneratedDocs`
+
 * Powershell
+
+`Pickle-Features -OutputDirectory C:\GeneratedDocs`
+
 * MSBuild
+
+    <Target Name="document">
+        <Pickles OutputDirectory="C:\GeneratedDocs" />
+    </Target>
+
 * NAnt
+
+    <Target Name="document">
+        <Pickles output="C:\GeneratedDocs" />
+    </Target>
 
 ## Test Results Format
 

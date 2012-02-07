@@ -25,22 +25,22 @@ html, json, word, dita
 
 * Console
 
-`Pickles.exe --documentation-format=NUnit`
+`Pickles.exe --documentation-format=Word`
 
-`Pickles.exe -df=NUnit`
+`Pickles.exe -df=Word`
 
 * Powershell
 
-`Pickle-Features -DocumentationFormat NUnit`
+`Pickle-Features -DocumentationFormat Word`
 
 * MSBuild
 
     <Target Name="document">
-        <Pickles DocumentationFormat="NUnit" />
+        <Pickles DocumentationFormat="Word" />
     </Target>
 
 * NAnt
 
     <Target Name="document">
-        <Pickles documentationFormat="NUnit" />
+        <Pickles documentationFormat="Word" />
     </Target>

@@ -17,6 +17,7 @@ Any valid directory path, either absolute or relative.
 * Console
 
 `Pickles.exe --output-directory=C:\GeneratedDocs`
+
 `Pickles.exe -o=C:\GeneratedDocs`
 
 * Powershell

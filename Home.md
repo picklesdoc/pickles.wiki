@@ -14,7 +14,7 @@ Pickles is very simple at heart.  You point it to a directory tree containing yo
 
 See the [[Getting Started|GettingStarted]] page for more details.
 
-There are currently three ways of running Pickles:
+There are currently several ways of running Pickles:
 
 - [[Console Application|ConsoleApplication]]
 - [[NAnt task|NAntTask]]
@@ -22,6 +22,8 @@ There are currently three ways of running Pickles:
 - [[PowerShell commandlet|PowerShell commandlet]]
 
 The console application should be easy to add into any build process and the NAnt and MSBuild runners are meant to work with the most popular build tools in the .NET space right now.
+
+Each of the runners provides a [[set of arguments|Arguments]] to let you control the output of Pickles.
 
 ### Using the Generated output
 

@@ -2,7 +2,7 @@
 
 ### Explanation
 
-Allows the user to customize where the generated output will go.
+Identifies the folder where Pickles will put the generated output
 
 ### Default Value
 

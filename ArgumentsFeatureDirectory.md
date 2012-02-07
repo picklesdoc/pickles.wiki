@@ -1,4 +1,4 @@
-## Feature Directory
+# Feature Directory
 
 ### Explanation
 

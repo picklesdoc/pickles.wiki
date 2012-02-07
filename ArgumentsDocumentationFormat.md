@@ -1,4 +1,4 @@
-## Documentation Format
+# Documentation Format
 
 ### Explanation
 

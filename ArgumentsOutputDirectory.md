@@ -32,6 +32,6 @@ Any valid directory path, either absolute or relative.
 
 * NAnt
 
-    <Target Name="document">
-        <Pickles output="C:\GeneratedDocs" />
-    </Target>
+    <target Name="document">
+        <pickles output="C:\GeneratedDocs" />
+    </target>

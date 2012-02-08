@@ -35,9 +35,9 @@ html, json, word, dita
 
 * MSBuild
 
-    <Target Name="document">
-        <Pickles DocumentationFormat="Word" />
-    </Target>
+    <target Name="document">
+        <pickles DocumentationFormat="Word" />
+    </target>
 
 * NAnt
 

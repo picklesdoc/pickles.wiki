@@ -34,6 +34,6 @@ Any valid string.
 
 * NAnt
 
-    <Target Name="document">
-        <Pickles systemUnderTestVersion="2.0.1beta" />
-    </Target>
+    <target Name="document">
+        <pickles systemUnderTestVersion="2.0.1beta" />
+    </target>

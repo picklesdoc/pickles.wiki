@@ -10,7 +10,7 @@ None.
 
 ### Possible Values
 
-Any valid path.
+Any path to a valid results file in XML format.
 
 ### Usage
 

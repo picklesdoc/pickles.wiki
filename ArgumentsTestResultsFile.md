@@ -2,19 +2,36 @@
 
 ### Explanation
 
-If the user decides to weave test results into the generated output then this specifies what format the test results are in
+Path to the XML results file
 
 ### Default Value
 
-NUnit
+None.
 
 ### Possible Values
 
-NUnit, xUnit
+Any valid path.
 
 ### Usage
 
 * Console
+
+`Pickles.exe --link-results-file=C:\MyProject\Reports\results.xml`
+
+`Pickles.exe -lr=C:\MyProject\Reports\results.xml`
+
 * Powershell
+
+`Pickle-Features -TestResultsFile C:\MyProject\Reports\results.xml`
+
 * MSBuild
+
+    <Target Name="document">
+        <Pickles ResultsFile="C:\MyProject\Reports\results.xml" />
+    </Target>
+
 * NAnt
+
+    <target Name="document">
+        <pickles resultsFile="C:\MyProject\Reports\results.xml" />
+    </target>

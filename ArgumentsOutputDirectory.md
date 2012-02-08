@@ -2,11 +2,11 @@
 
 ### Explanation
 
-Identifies the folder where Pickles will put the generated output
+The folder where Pickles will put the generated output
 
 ### Default Value
 
-None as yet.
+None as yet. (should be the value of the TEMP environment variable, will fix in later version)
 
 ### Possible Values
 

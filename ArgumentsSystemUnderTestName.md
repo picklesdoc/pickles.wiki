@@ -32,6 +32,6 @@ Any valid string.
 
 * NAnt
 
-    <Target Name="document">
-        <Pickles systemUnderTestName="MyProject" />
-    </Target>
+    <target Name="document">
+        <pickles systemUnderTestName="MyProject" />
+    </target>

@@ -27,11 +27,11 @@ Any valid directory path, either absolute or relative.
 * MSBuild
 
     <Target Name="document">
-        <Pickles FeatureDirectory="$(FeatureDirectory)" />
+        <Pickles FeatureDirectory="C:\MyProject\Features" />
     </Target>
 
 * NAnt
 
-    <Target Name="document">
-        <Pickles FeatureDirectory="$(FeatureDirectory)" />
-    </Target>
+    <target Name="document">
+        <pickles FeatureDirectory="C:\MyProject\Features" />
+    </target>

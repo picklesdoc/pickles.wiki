@@ -24,7 +24,7 @@ nunit, xunit
 
 * Powershell
 
-`Pickle-Features -TestResultsFormat=xunit`
+`Pickle-Features -TestResultsFormat xunit`
 
 * MSBuild
 
@@ -35,5 +35,5 @@ nunit, xunit
 * NAnt
 
     <target Name="document">
-        <Pickles resultsFormat="xunit" />
+        <pickles resultsFormat="xunit" />
     </target>

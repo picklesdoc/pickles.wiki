@@ -12,7 +12,7 @@ nunit
 
 ### Possible Values
 
-nunit, xunit
+nunit, xunit, mstest
 
 ### Usage
 

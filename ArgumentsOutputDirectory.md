@@ -25,13 +25,14 @@ Any valid directory path, either absolute or relative.
 `Pickle-Features -OutputDirectory C:\GeneratedDocs`
 
 * MSBuild
-
+```xml
     <Target Name="document">
         <Pickles OutputDirectory="C:\GeneratedDocs" />
     </Target>
-
+```
 * NAnt
-
+```xml
     <target Name="document">
         <pickles output="C:\GeneratedDocs" />
     </target>
+```

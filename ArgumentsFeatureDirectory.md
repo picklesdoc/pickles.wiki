@@ -25,13 +25,14 @@ Any valid directory path, either absolute or relative.
 `Pickle-Features -FeatureDirectory C:\MyProject\Features`
 
 * MSBuild
-
+```xml
     <Target Name="document">
         <Pickles FeatureDirectory="C:\MyProject\Features" />
     </Target>
-
+```
 * NAnt
-
+```xml
     <target Name="document">
         <pickles FeatureDirectory="C:\MyProject\Features" />
     </target>
+```

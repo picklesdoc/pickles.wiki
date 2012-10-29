@@ -27,13 +27,14 @@ Any valid string.
 `Pickle-Features -SystemUnderTestVersion 2.0.1beta`
 
 * MSBuild
-
+```xml
     <Target Name="document">
         <Pickles SystemUnderTestVersion="2.0.1beta" />
     </Target>
-
+```
 * NAnt
-
+```xml
     <target Name="document">
         <pickles systemUnderTestVersion="2.0.1beta" />
     </target>
+```

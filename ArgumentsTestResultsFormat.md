@@ -28,16 +28,12 @@ nunit, xunit, mstest
 
 * MSBuild
 
-<pre>
-     &lt;Target Name="document"&gt;
-         &lt;Pickles ResultsFormat="xunit" /&gt;
-     &lt;/Target&gt;
-</pre>
+    <Target Name="document">
+        <Pickles ResultsFormat="xunit" />
+    </Target>
 
 * NAnt
 
-<pre>
-     &lt;target name="document"&gt;
-         &lt;pickles resultsFormat="xunit" /&gt;
-     &lt;/target&gt;
-</pre>
+    <target Name="document">
+        <pickles resultsFormat="xunit" />
+    </target>

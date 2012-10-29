@@ -27,13 +27,14 @@ nunit, xunit, mstest
 `Pickle-Features -TestResultsFormat xunit`
 
 * MSBuild
-
+```xml
     <Target Name="document">
         <Pickles ResultsFormat="xunit" />
     </Target>
-
+```
 * NAnt
-
+```xml
     <target Name="document">
         <pickles resultsFormat="xunit" />
     </target>
+```

@@ -26,12 +26,16 @@ Any path to a valid results file in XML format.
 
 * MSBuild
 
-    <Target Name="document">
-        <Pickles ResultsFile="C:\MyProject\Reports\results.xml" />
-    </Target>
+<pre>
+     &lt;Target Name="document"&gt;
+         &lt;Pickles ResultsFile="C:\MyProject\Reports\results.xml" /&gt;
+     &lt;/Target&gt;
+</pre>
 
 * NAnt
 
-    <target Name="document">
-        <pickles resultsFile="C:\MyProject\Reports\results.xml" />
-    </target>
+<pre>
+     &lt;target name="document"&gt;
+         &lt;pickles resultsFile="C:\MyProject\Reports\results.xml" /&gt;
+     &lt;/target&gt;
+</pre>

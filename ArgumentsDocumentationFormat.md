@@ -34,13 +34,14 @@ html, json, word, dita
 `Pickle-Features -DocumentationFormat Word`
 
 * MSBuild
-
+```xml
     <target Name="document">
         <pickles DocumentationFormat="Word" />
     </target>
-
+```
 * NAnt
-
+```xml
     <Target Name="document">
         <Pickles documentationFormat="Word" />
     </Target>
+```

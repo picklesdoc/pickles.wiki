@@ -25,17 +25,14 @@ Any path to a valid results file in XML format.
 `Pickle-Features -TestResultsFile C:\MyProject\Reports\results.xml`
 
 * MSBuild
-
-<pre>
-     &lt;Target Name="document"&gt;
-         &lt;Pickles ResultsFile="C:\MyProject\Reports\results.xml" /&gt;
-     &lt;/Target&gt;
-</pre>
-
+```xml
+     <Target Name="document">
+         <Pickles ResultsFile="C:\MyProject\Reports\results.xml" />
+     </Target>
+```
 * NAnt
-
-<pre>
-     &lt;target name="document"&gt;
-         &lt;pickles resultsFile="C:\MyProject\Reports\results.xml" /&gt;
-     &lt;/target&gt;
-</pre>
+```xml
+     <target name="document">
+         <pickles resultsFile="C:\MyProject\Reports\results.xml" />
+     </target>
+```

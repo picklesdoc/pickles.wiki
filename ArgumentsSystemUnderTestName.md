@@ -25,13 +25,14 @@ Any valid string.
 `Pickle-Features -SystemUnderTestName MyProject`
 
 * MSBuild
-
+```xml
     <Target Name="document">
         <Pickles SystemUnderTestName="MyProject" />
     </Target>
-
+```
 * NAnt
-
+```xml
     <target Name="document">
         <pickles systemUnderTestName="MyProject" />
     </target>
+```

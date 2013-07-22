@@ -1,7 +1,12 @@
+1. Check the version number, which is kept in several places
+   1. /src/Pickles/VersionInfo.cs
+   1. project.build
 1. Do a pull to get the latest code from the repository
-2. Perform a `git tag vx.y` where x.y is the major and minor version number
-3. Push the tag to github
-4. Build local nuget package with command `build pack` run in the root of the working folder
-5. Upload the nuget package to nuget gallery
-6. Grab latest build artifact from teamcity.codebetter.com and upload it to the amazon S3 storage area.
-7. Make an announcement on pickles-dev group.
+1. Perform a `git tag vx.y` where x.y is the major and minor version number
+1. Push the tag to github
+1. Build local nuget package with command `build pack` run in the root of the working folder
+1. Upload the nuget package to nuget gallery
+1. Grab latest build artifact from teamcity.codebetter.com and upload it to the amazon S3 storage area. Remember to set the appropriate access permissions
+1. Update the picklesdoc website to point to the new version
+1. Increase the version number (in all places) and push the changes to github
+1. Make an announcement on pickles-dev group.

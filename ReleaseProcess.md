@@ -10,3 +10,4 @@
 1. Generate outputs with new version and add to website
 1. Increase the version number (in all places) and push the changes to github
 1. Make an announcement on pickles-dev group.
+1. Tweet using @PicklesDoc

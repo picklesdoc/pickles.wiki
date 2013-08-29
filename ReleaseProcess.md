@@ -7,5 +7,6 @@
 1. Upload the nuget packages to nuget gallery
 1. Grab latest build artifact from teamcity.codebetter.com and upload it to the amazon S3 storage area. Remember to set the appropriate access permissions!
 1. Update the picklesdoc website to point to the new version
+1. Generate outputs with new version and add to website
 1. Increase the version number (in all places) and push the changes to github
 1. Make an announcement on pickles-dev group.

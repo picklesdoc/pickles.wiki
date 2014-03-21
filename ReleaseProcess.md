@@ -1,5 +1,5 @@
 1. Check the version number in project.build (/src/Pickles/VersionInfo.cs will be updated during build)
-1. Open a command line and run "build.cmd release"
+1. Open a command line and run "release.cmd release"
 1. Create a [release](https://github.com/picklesdoc/pickles/releases/) on GitHub
    1. with release notes
    1. tag it with 'vx.y.z' where x is the major version, y the minor version and z the revision number

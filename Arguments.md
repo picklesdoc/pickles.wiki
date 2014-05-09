@@ -1,1 +1,1 @@
-Moved to http://www.picklesdoc.com/#!Pages/arguments.md
+Moved to http://www.picklesdoc.com/#!Pages/Arguments.md

@@ -1,4 +1,1 @@
-NAnt Task
-=========
-
-Coming soon!
+Moved to http://www.picklesdoc.com/#!Pages/nanttask.md

@@ -1,1 +1,0 @@
-Moved to http://www.picklesdoc.com/#!Pages/ArgumentsDocumentationFormat.md

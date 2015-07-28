@@ -27,6 +27,5 @@ We denote versions with x.y.z where x is the major version, y the minor version 
 1. Update the picklesdoc website to point to the new version
 1. Push the nuget packages from myget to nuget gallery by running "DeployToNuget x.y.z"
 2. Upload the chocolatey package to chocolatey by running "DeployToChocolatey x.y.z"
-1. Make an announcement on pickles-dev group.
 1. Tweet using @PicklesDoc
  

@@ -28,7 +28,7 @@ We denote versions with x.y.z where x is the major version, y the minor version 
    1. Generate outputs with new version (this is already done by the "test the runners" step)
    1. Add to website
    1. Update the picklesdoc website to point to the new version
-1. Push the changes to the picklesdoc.github.com repository
+   1. Push the changes to the picklesdoc.github.com repository
 1. Push the nuget packages from myget to nuget gallery by running "DeployToNuget x.y.z"
 2. Upload the chocolatey package to chocolatey by running "DeployToChocolatey x.y.z"
 1. Tweet using @PicklesDoc

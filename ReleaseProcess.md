@@ -18,11 +18,11 @@ We denote versions with x.y.z where x is the major version, y the minor version 
 		1. testRunnerCmd.cmd x.y.z
 		2. testRunnerMsBuild.cmd x.y.z
 		3. testRunnerPowerShell x.y.z
-1. Push the changes to the release branch on GitHub
+1. Push the changes to the master branch on GitHub
 1. Create a [release](https://github.com/picklesdoc/pickles/releases/) on GitHub
    1. called vx.y.z 
    1. with release notes
-   1. tag it with 'vx.y.z' on branch release
+   1. tag it with 'vx.y.z' on branch master
    1. Upload file "$/deploy/pickles-RUNNER-x.y.z.zip" for each RUNNER to the release
 1. Run "DeployOutput.cmd x.y.z" - this will
    1. Generate outputs with new version (this is already done by the "test the runners" step)

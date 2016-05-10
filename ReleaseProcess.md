@@ -2,7 +2,7 @@
 
 We denote versions with x.y.z where x is the major version, y the minor version and z the revision number
 
-1. Update ReleaseNotes.md to include the new release
+1. Update CHANGELOG.md to include the new release
 	1. Release Number
 	2. Date 
 	3. New Feature(s) if any

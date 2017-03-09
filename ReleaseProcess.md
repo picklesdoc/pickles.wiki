@@ -2,6 +2,7 @@
 
 We denote versions with x.y.z where x is the major version, y the minor version and z the revision number
 
+1. Create a branch release-x.y.z
 1. Update CHANGELOG.md to include the new release
 	1. Release Number
 	2. Date 
@@ -18,19 +19,25 @@ We denote versions with x.y.z where x is the major version, y the minor version 
 		1. testRunnerCmd.cmd x.y.z
 		2. testRunnerMsBuild.cmd x.y.z
 		3. testRunnerPowerShell x.y.z
-1. Push the changes to the master branch on GitHub
+1. Run `DeployArtifacts.cmd x.y.z` - this will
+   1. Run "DeployOutput.cmd x.y.z" - this will
+      1. Generate outputs with new version (this is already done by the "test the runners" step)
+      1. commit the changes to the repository
+   1. Push the nuget packages to nuget gallery by running "DeployToNuget x.y.z"
+   1. Upload the chocolatey packages to chocolatey by running "DeployToChocolatey x.y.z"
+1. Push the release branch to GitHub
+1. Merge to the develop branch
+   1. Create a pull request from the release branch to the develop branch
+   1. Wait for the continuous build to be green
+   1. Merge the pull request
+1. Merge to the master branch
+   1. Create a pull request from the develop brnach to the master branch
+   1. Wait for the continuous build to be green
+   1. Merge the pull request
 1. Create a [release](https://github.com/picklesdoc/pickles/releases/) on GitHub
    1. called vx.y.z 
    1. with release notes
    1. tag it with 'vx.y.z' on branch master
    1. Upload file "$/deploy/pickles-RUNNER-x.y.z.zip" for each RUNNER to the release
-1. Run `DeployArtifacts.cmd x.y.z` - this will
-   1. Run "DeployOutput.cmd x.y.z" - this will
-      1. Generate outputs with new version (this is already done by the "test the runners" step)
-      1. Add to website
-      1. Update the picklesdoc website to point to the new version
-      1. Push the changes to the picklesdoc.github.com repository
-   1. Push the nuget packages from myget to nuget gallery by running "DeployToNuget x.y.z"
-   1. Upload the chocolatey package to chocolatey by running "DeployToChocolatey x.y.z"
 1. Tweet using @PicklesDoc
  

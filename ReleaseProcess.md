@@ -31,9 +31,11 @@ We denote versions with x.y.z where x is the major version, y the minor version 
    1. Wait for the continuous build to be green
    1. Merge the pull request
 1. Merge to the master branch
-   1. Create a pull request from the develop brnach to the master branch
-   1. Wait for the continuous build to be green
-   1. Merge the pull request
+   1. Pull the development branch to your local machine
+   1. Pull the master branch to your local machine and check it out
+   1. Merge development into master using `git merge develop --squash --strategy-option theirs`
+   1. Commit the changes with a comment like "Version x.y.z"
+   1. Push master to the remote and wait for the build to finish
 1. Create a [release](https://github.com/picklesdoc/pickles/releases/) on GitHub
    1. called vx.y.z 
    1. with release notes

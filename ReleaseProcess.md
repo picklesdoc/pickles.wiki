@@ -37,4 +37,7 @@ We denote versions with x.y.z where x is the major version, y the minor version 
    1. Upload file "$/deploy/pickles-RUNNER-x.y.z.zip" for each RUNNER to the release
 1. Remove ready-to-be-released label from each issue/pr that is released, and add a "released in version [x.y.z](...)" comment.
 1. Tweet using @PicklesDoc
+
+
+PS: the "Release" branch is only used for historical purposes. We used to put releases on their. These days, we tag the master branch with the release.
  

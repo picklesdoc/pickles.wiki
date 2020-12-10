@@ -2,7 +2,7 @@
 
 We denote versions with x.y.z where x is the major version, y the minor version and z the revision number
 
-1. Create a branch release-x.y.z
+1. Create a branch release-x.y.z, and check it out
 1. Update CHANGELOG.md to include the new release
 	1. Release Number
 	2. Date 
@@ -25,9 +25,9 @@ We denote versions with x.y.z where x is the major version, y the minor version 
       1. commit the changes to the repository
    1. Push the nuget packages to nuget gallery by running "DeployToNuget x.y.z"
    1. Upload the chocolatey packages to chocolatey by running "DeployToChocolatey x.y.z"
-1. Push the release branch to GitHub
+1. Push the release-x.y.z branch to GitHub
 1. Merge to the master branch
-   1. Create a pull request from the release branch to the master branch
+   1. Create a pull request from the release-x.y.z branch to the master branch
    1. Wait for the continuous build to be green
    1. Merge the pull request
 1. Create a [release](https://github.com/picklesdoc/pickles/releases/) on GitHub

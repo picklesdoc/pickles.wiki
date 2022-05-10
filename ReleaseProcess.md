@@ -8,12 +8,12 @@ We denote versions with x.y.z where x is the major version, y the minor version 
 	2. Date 
 	3. New Feature(s) if any
 	4. Bug(s) Fixed if any 
-1. Check the version number in build.bat
-1. Open a command line and run "build.bat". This will do the following:
+1. Check the version number in _build\build.cs
+1. Open a command line and run "build". This will do the following:
 	1. build the code
 	2. run unit tests
 	2. zip the runners
-	3. create nuget and chocolatey packages 
+	3. create nuget packages 
 	2. Unzip the files in the deploy folder by running "unzip x.y.z"
 	3. Test the runners
 		1. testRunnerCmd.cmd x.y.z
